@@ -24,13 +24,12 @@ The main goal is to learn how to use external JavaScript libraries in a web appl
 
 The application is based on the original wireframe from Project 1. The original layout is kept because the main focus of this project is the use of external JavaScript libraries.
 
-![Wireframe](images/wireframe.png)
+![Wireframe](images/picture.png)
 
 ## Web links
 
-- **Published application:** [Add published application URL here]
-- **GitHub repository:** [Add GitHub repository URL here]
-- **Project video presentation:** [Add video URL here]
+- **Published application:** https://sacce656.github.io/project3-libraries/
+- **GitHub repository:** https://github.com/SaCCe656/project3-libraries
 
 ## About the application
 
