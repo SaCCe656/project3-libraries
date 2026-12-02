@@ -24,7 +24,6 @@ The main goal is to learn how to use external JavaScript libraries in a web appl
 
 The application is based on the original wireframe from Project 1. The original layout is kept because the main focus of this project is the use of external JavaScript libraries.
 
-![Wireframe](images/picture.png)
 
 ## Web links
 
@@ -66,7 +65,7 @@ The application is an improved version of my Project 1 To-do List. In this versi
 
 ## Screenshots
 
-![Screenshot of the application](images/screenshot.png)
+![Screenshot of the application](images/picture.png)
 
 ## Known issues / limitations
 
